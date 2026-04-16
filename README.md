@@ -8,7 +8,7 @@ Entusiasta de Cloud & Infrastructure com 10 anos de experiência em TI. Atualmen
 - 🛠️ Tecnologias: Windows Server, Redes, AWS, Robot Framework.
 
 ## Conecte-se comigo:
-[LinkedIn](https://www.linkedin.com/in/fabio-figueiredo-5601041b2) | [Portfólio AWS](https://github.com/FabioSF10/meu-portfolio-aws)  | [Meus projetos em uso no trabalho]([https://github.com/FabioSF10/meu-portfolio-aws](https://github.com/FabioSF10/INTS-Projetos))
+[LinkedIn](https://www.linkedin.com/in/fabio-figueiredo-5601041b2) | [Portfólio AWS](https://github.com/FabioSF10/meu-portfolio-aws)  | [Meus projetos em uso no trabalho](https://github.com/FabioSF10/INTS-Projetos)
 
 ## 🛠️ Tech Stack
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
