@@ -1,0 +1,17 @@
+# Olá, eu sou o Fabio Stefano 👋
+
+Entusiasta de Cloud & Infrastructure com 10 anos de experiência em TI. Atualmente focado em modernização de infraestrutura e automação.
+
+- 🔭 Atualmente trabalho como **Suporte Técnico de T.I. no INTS**.
+- ☁️ Estudando intensamente **AWS, CI/CD e Automação**.
+- 🤖 Criando agentes de IA e explorando o **Microsoft AI Foundry**.
+- 🛠️ Tecnologias: Windows Server, Redes, AWS, Robot Framework.
+
+## Conecte-se comigo:
+[LinkedIn](SEU_LINK_AQUI) | [Portfólio AWS](https://github.com/FabioSF10/meu-portfolio-aws)
+
+## 🛠️ Tech Stack
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge&logo=windows-server&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
