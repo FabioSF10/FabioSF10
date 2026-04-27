@@ -1,6 +1,8 @@
 # Olá, eu sou o Fabio Stefano 👋
 
-Entusiasta de Cloud & Infrastructure com 10 anos de experiência em TI. Atualmente focado em modernização de infraestrutura e automação.
+Profissional de Infraestrutura de TI com 10+ anos de experiência em suporte e ambientes corporativos, atuando com redes, Active Directory e sistemas Windows.
+
+Atualmente em transição para Cloud (AWS), desenvolvendo projetos práticos com EC2, S3, Lambda e automação.
 
 - 🔭 Atualmente trabalho como **Suporte Técnico de T.I. no INTS**.
 - ☁️ Estudando intensamente **AWS, CI/CD e Automação**.
